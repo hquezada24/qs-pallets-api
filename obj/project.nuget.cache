@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "rGMf3cEa/bA=",
+  "success": true,
+  "projectFilePath": "/home/hugo/qs-pallets-api/qs-pallets-api.csproj",
+  "expectedPackageFiles": [
+    "/home/hugo/.nuget/packages/microsoft.aspnetcore.openapi/9.0.4/microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
+    "/home/hugo/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

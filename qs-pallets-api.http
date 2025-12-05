@@ -1,0 +1,6 @@
+@qs_pallets_api_HostAddress = http://localhost:5108
+
+GET {{qs_pallets_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
